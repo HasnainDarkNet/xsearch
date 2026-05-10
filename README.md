@@ -1,4 +1,5 @@
 # XSearch 🔍
+<img width="633" height="423" alt="Capture" src="https://github.com/user-attachments/assets/1846590b-4837-41b6-b719-ee115bdafdef" />
 
 > Hacker Style Terminal Browser Search Tool
 
